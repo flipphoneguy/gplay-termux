@@ -1,0 +1,11 @@
+# Core dependencies — always required
+gpapi>=0.4.4
+requests>=2.25.0
+protobuf>=3.19.0,<4.0.0
+cloudscraper>=1.2.71
+flask>=2.0.0
+flask-cors>=3.0.0
+
+# gunicorn: production WSGI server
+# Works on Termux; setup.sh installs gevent separately (optional C extension)
+gunicorn>=21.0.0
